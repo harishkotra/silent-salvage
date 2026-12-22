@@ -2,6 +2,12 @@
 
 Two captains compete for the cargo of three North Atlantic wrecks. Nine divers must last three dives. Send a larger crew to a wreck to claim its salvage. A tie pays neither captain. Every diver sent stays below. Whoever recovers the most salvage wins.
 
+
+
+https://github.com/user-attachments/assets/c1058580-2cd2-4b22-b8ac-44548994d75d
+
+
+
 ## Play locally
 
 Use Node 22 and npm. From this directory run:
