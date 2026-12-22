@@ -1,0 +1,22 @@
+node_modules/
+dist/
+artifacts/
+cache/
+fhevmTemp/
+
+# Local configuration, caches and generated media
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.idea/
+.vscode/
+coverage/
+test-results/
+playwright-report/
+demo/
+*.mp4
+/TECHNICAL_BLOG.md
+/X_THREAD.md
+/LINKEDIN_POST.md

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#123b4b" />
+    <title>Silent Salvage — Dive chart</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header>
+      <a href="./" class="brand">⚓ Silent Salvage</a
+      ><button id="rules">Field manual</button>
+    </header>
+    <main>
+      <div class="intro">
+        <div>
+          <p class="location">North Atlantic wreck field</p>
+          <h1>Dive chart</h1>
+        </div>
+        <div class="modes" aria-label="Game mode">
+          <button id="practice" aria-pressed="true">Practice</button
+          ><button id="live" aria-pressed="false">Sepolia</button>
+        </div>
+      </div>
+      <section id="lobby" hidden>
+        <h2>Sepolia bridge</h2>
+        <p id="brief"></p>
+        <div class="lobbyControls">
+          <button id="connect">Connect wallet</button
+          ><button id="create" hidden>Open room</button>
+          <form id="find" hidden>
+            <label
+              >Room number
+              <input
+                id="room"
+                type="text"
+                inputmode="numeric"
+                pattern="[1-9][0-9]*"
+                required /></label
+            ><button>Find room</button>
+          </form>
+          <button id="join" hidden>Take second seat</button
+          ><button id="refresh" hidden>Refresh room</button
+          ><button id="unlock" hidden>Read private reserve</button>
+        </div>
+      </section>
+      <section id="table">
+        <div class="chart">
+          <div class="chartTop">
+            <span id="round"></span><span class="chartCompass">N ↑</span>
+          </div>
+          <div class="sites" id="sites"></div>
+          <div class="chartFoot">
+            <span>Depths in metres</span><span>47° N &nbsp; 31° W</span>
+          </div>
+        </div>
+        <div class="orders">
+          <div>
+            <h2 id="orderTitle"></h2>
+            <p id="hint"></p>
+          </div>
+          <button id="send" class="primary"></button>
+        </div>
+        <div class="lower">
+          <section>
+            <h2>Salvage ledger</h2>
+            <dl id="ledger"></dl>
+          </section>
+          <section>
+            <h2>Dive log</h2>
+            <div id="log"></div>
+          </section>
+        </div>
+      </section>
+      <p id="status" role="status"></p>
+    </main>
+    <footer class="credits">
+      <span>Built By <a href="https://harishkotra.me" target="_blank" rel="noopener noreferrer">Harish Kotra</a></span>
+      <a href="https://dailybuild.xyz" target="_blank" rel="noopener noreferrer">Checkout my other builds</a>
+    </footer>
+    <dialog id="manual">
+      <h2>Field manual</h2>
+      <p>
+        Two captains. Nine divers each. Three dives to recover the most salvage.
+      </p>
+      <ol>
+        <li>
+          Split your available crew across three wrecks. You can hold divers
+          back, even your whole crew.
+        </li>
+        <li>
+          At each wreck, the larger crew earns its salvage. A tie earns nothing.
+          Every deployed diver leaves your reserve.
+        </li>
+        <li>
+          Read the outcomes and plan the next dive. After three dives, the
+          highest total wins. Equal scores draw.
+        </li>
+      </ol>
+      <p>
+        Practice runs on this device against a computer captain. Sepolia
+        encrypts both captains’ orders and reserves. Only wreck winners and
+        scores become public.
+      </p>
+      <form method="dialog">
+        <button class="primary">Return to chart</button>
+      </form>
+    </dialog>
+    <script type="module" src="/src/main.mjs"></script>
+  </body>
+</html>
